@@ -1,4 +1,4 @@
-const CACHE='failati-v420-20261130';
+const CACHE='failati-v430-20261217';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
